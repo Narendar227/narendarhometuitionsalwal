@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       'Expert home tutors for school students in Alwal and nearby North Secunderabad neighborhoods. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
     images: [
       {
-        url: '/images/narendar-logo.png',
+        url: '/images/narendar-home-tuitions-alwal-logo.png',
         width: 1200,
         height: 1200,
         alt: 'Narendar Home Tuitions logo',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: 'Narendar Home Tuitions Alwal | Home Tutors in Alwal Secunderabad',
     description:
       'Home tuition enquiries for school students in Alwal and nearby North Secunderabad neighborhoods.',
-    images: ['/images/narendar-logo.png'],
+    images: ['/images/narendar-home-tuitions-alwal-logo.png'],
   },
   robots: {
     index: true,
@@ -86,9 +86,9 @@ const jsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${siteUrl}#business`,
   name: 'Narendar Home Tuitions',
-  image: `${siteUrl}/images/narendar-logo.png`,
+  image: `${siteUrl}/images/narendar-home-tuitions-alwal-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Alwal, Secunderabad, including nearby North Secunderabad neighborhoods.',
